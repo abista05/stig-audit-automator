@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Parse Nessus/ACAS (.nessus) XML exports into a prioritized CSV report."""
 
 import argparse
