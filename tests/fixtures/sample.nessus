@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<NessusClientData_v2>
+  <Report name="Sample Baseline Scan">
+    <ReportHost name="192.168.10.25">
+      <ReportItem port="445" protocol="tcp" severity="4" pluginID="97833" pluginName="MS17-010: Security Update for Microsoft Windows SMB Server">
+        <cve>CVE-2017-0144</cve>
+        <cve>CVE-2017-0145</cve>
+        <synopsis>The remote Windows host is affected by multiple vulnerabilities.</synopsis>
+        <solution>Apply the appropriate Microsoft security updates.</solution>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" severity="2" pluginID="42873" pluginName="SSL Medium Strength Cipher Suites Supported">
+        <synopsis>The remote host supports the use of SSL ciphers that offer medium strength encryption.</synopsis>
+        <solution>Reconfigure the affected application to avoid use of medium strength ciphers.</solution>
+      </ReportItem>
+      <ReportItem port="0" protocol="tcp" severity="0" pluginID="19506" pluginName="Nessus Scan Information">
+        <synopsis>Information about the Nessus scan.</synopsis>
+        <solution>n/a</solution>
+      </ReportItem>
+    </ReportHost>
+  </Report>
+</NessusClientData_v2>
