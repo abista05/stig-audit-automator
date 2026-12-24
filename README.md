@@ -15,3 +15,10 @@ A lightweight, open-source toolkit for automating baseline security compliance c
 ```bash
 git clone https://github.com/abista05/stig-audit-automator.git
 cd stig-audit-automator
+```
+
+## Roadmap
+- [x] Add initial PowerShell Windows hardening check module
+- [x] Add Python parser for Nessus/ACAS `.nessus` XML exports
+- [x] Add GitHub Actions CI for linting (`PSScriptAnalyzer` & `ruff`)
+- [x] Tag `v0.1.0` initial release
